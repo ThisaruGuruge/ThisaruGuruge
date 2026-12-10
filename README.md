@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Thisaru
 
-Integration Engineer & Tech Lead @ [WSO2](https://wso2.com) | Core Contributor to [Ballerina](https://ballerina.io)
+Integration Engineer & Tech Lead @ [Choreo Labs](https://choreolabs.com) (Formerly known as [WSO2](https://wso2.com)) | Core Contributor to [Ballerina](https://ballerina.io) | Open Source
 
 ---
 
